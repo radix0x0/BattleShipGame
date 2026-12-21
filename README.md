@@ -22,7 +22,9 @@
 
 **Inspired by [Star Trek (2009)](https://en.wikipedia.org/wiki/Star_Trek_(film)).**
 
-![Star Trek 2009](Image/startrek.jpg)
+<p align="center">
+  <img src="Image/startrek.jpg" alt="Star Trek 2009" width="280">
+</p>
 
 > Your ship is the **USS Enterprise (NCC-1701)**, concealed in the rings of Saturn's dust.
 > Ahead lies a concealed **Vulcan Fleet** - a Scout, Cruiser, and Warbird.
