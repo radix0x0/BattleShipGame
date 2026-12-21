@@ -1,0 +1,27 @@
+name: Java CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Compile main and test sources
+        run: javac -d out src/main/java/com/radix0x0/battleship/*.java src/test/java/com/radix0x0/battleship/*.java
+
+      - name: Run unit tests
+        run: java -ea -cp out com.radix0x0.battleship.GameEngineTest
