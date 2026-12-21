@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" aria-label="BattleShipGame v2 — Live Tactical Radar Session">
+  <rect width="900" height="426" rx="12" fill="#0c0e12"/>
+  <rect x="0.75" y="0.75" width="898.5" height="424.5" rx="11.5" fill="none" stroke="#262c38" stroke-width="1.5"/>
+  <path d="M 1 12 Q 1 1 12 1 L 888 1 Q 899 1 899 12 L 899 38 L 1 38 Z" fill="#13161c"/>
+  <circle cx="24" cy="20" r="5" fill="#e09f4e"/>
+  <circle cx="42" cy="20" r="5" fill="#8ecae6" opacity="0.8"/>
+  <circle cx="60" cy="20" r="5" fill="#3a4252"/>
+  <text x="80" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#9ca3af">BattleShipGame v2 — Live Tactical Radar Session</text>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#1e2430" stroke-width="1"/>
+  <text x="26" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">$ javac -d out src/main/java/com/radix0x0/battleship/*.java &amp;&amp; java -cp out com.radix0x0.battleship.Main</text>
+  <text x="26" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e09f4e" xml:space="preserve">==================================================================</text>
+  <text x="26" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve">       BATTLESHIP v2 :: USS ENTERPRISE vs. VULCAN FLEET</text>
+  <text x="26" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#9ca3af" xml:space="preserve">          Inspired by Star Trek (2009) - Saturn Nebula</text>
+  <text x="26" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e09f4e" xml:space="preserve">==================================================================</text>
+  <text x="26" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve">=== MISSION START: Cadet (6x6 Saturn Nebula Sector) ===</text>
+  <text x="26" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">    0  1  2  3  4  5</text>
+  <text x="26" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#9ca3af" xml:space="preserve">   +------------------</text>
+  <text x="26" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 0 | ~  O  ~  ~  ~  ~</text>
+  <text x="26" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 1 | O  ~  ~  ~  X  ~   &lt;- DIRECT HIT! Vulcan Scout damaged</text>
+  <text x="26" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 2 | ~  ~  ~  ~  X  ~   &lt;- SUNK! Vulcan Scout destroyed</text>
+  <text x="26" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 3 | ~  ~  ~  ~  ~  ~</text>
+  <text x="26" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 4 | ~  ~  O  ~  ~  ~</text>
+  <text x="26" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 5 | ~  ~  ~  ~  ~  ~</text>
+  <text x="26" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#86efac" xml:space="preserve">Torpedoes: 13 | Vulcan Ships Remaining: 2 | Accuracy: 40.0%</text>
+  <text x="26" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">$ java -ea -cp out com.radix0x0.battleship.GameEngineTest</text>
+  <text x="26" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#86efac" xml:space="preserve">All 8 BattleShipGame v2 tests passed!</text>
+</svg>

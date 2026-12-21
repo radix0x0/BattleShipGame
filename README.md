@@ -1,7 +1,22 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="BattleShipGame v2" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</div>
+
 # BattleShipGame v2 — USS Enterprise vs. Vulcan Fleet
 
 [![Java CI](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml/badge.svg)](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
+
+## Live v2 Tactical Radar Preview
+
+<p align="center">
+  <img src="./assets/demo-preview.svg" alt="BattleShipGame v2 — Live v2 Tactical Radar Preview" width="100%">
+</p>
 
 ## Backstory
 
