@@ -6,7 +6,7 @@
   </picture>
 </div>
 
-# BattleShipGame v2 — USS Enterprise vs. Vulcan Fleet
+# BattleShipGame v2 - USS Enterprise vs. Vulcan Fleet
 
 [![Java CI](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml/badge.svg)](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
@@ -15,7 +15,7 @@
 ## Live v2 Tactical Radar Preview
 
 <p align="center">
-  <img src="./assets/demo-preview.svg" alt="BattleShipGame v2 — Live v2 Tactical Radar Preview" width="100%">
+  <img src="./assets/demo-preview.svg" alt="BattleShipGame v2 - Live v2 Tactical Radar Preview" width="100%">
 </p>
 
 ## Backstory
@@ -25,7 +25,7 @@
 ![Star Trek 2009](Image/startrek.jpg)
 
 > Your ship is the **USS Enterprise (NCC-1701)**, concealed in the rings of Saturn's dust.
-> Ahead lies a concealed **Vulcan Fleet** — a Scout, Cruiser, and Warbird.
+> Ahead lies a concealed **Vulcan Fleet** - a Scout, Cruiser, and Warbird.
 > Neutralize every Vulcan vessel with your photon torpedoes before your torpedo budget runs dry and they lock onto your position.
 
 You can watch the iconic scene that inspired this game [here](https://www.youtube.com/watch?v=zlGRNRAL148).
@@ -40,9 +40,9 @@ BattleShipGame v2 upgrades the original single-file prototype into a modular, ze
 - **ASCII Tactical Radar**: Live fog-of-war grid (`~` Fog, `O` Miss, `X` Hit, `V` Revealed Ship on mission end)
 - **Non-overlapping Vulcan Fleet**: `Vulcan Scout` (2), `Vulcan Cruiser` (3), and `Vulcan Warbird` (4)
 - **Difficulty Modes**:
-  - **Cadet**: `6x6` sector, `18` photon torpedoes
-  - **Commander**: `8x8` sector, `24` photon torpedoes
-  - **Admiral**: `10x10` sector, `30` photon torpedoes
+ - **Cadet**: `6x6` sector, `18` photon torpedoes
+ - **Commander**: `8x8` sector, `24` photon torpedoes
+ - **Admiral**: `10x10` sector, `30` photon torpedoes
 - **Mission Telemetry**: Live torpedo counter, remaining Vulcan ships, and shot accuracy percentage
 - **Resilient CLI**: Interactive menu (`New Game`, `Rules`, `Difficulty`, `Quit`), replay loop, and full input validation
 
@@ -92,4 +92,4 @@ Please check out [Contributing.md](Contributing.md) to see how you can contribut
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 — see [LICENSE](LICENSE) for details.
+This project is licensed under the GNU General Public License v3.0 - see [LICENSE](LICENSE) for details.
