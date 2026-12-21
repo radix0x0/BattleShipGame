@@ -12,10 +12,10 @@
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
 
-## Live v2 Tactical Radar Preview
+## Live v2 Arcade Preview
 
 <p align="center">
-  <img src="./assets/demo-preview.svg" alt="BattleShipGame v2 - Live v2 Tactical Radar Preview" width="100%">
+  <img src="./assets/demo-preview.svg" alt="BattleShipGame v2 - Live Terminal Arcade Preview" width="100%">
 </p>
 
 ## Backstory

@@ -1,27 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" aria-label="BattleShipGame v2 - Live Tactical Radar Session">
-  <rect width="900" height="426" rx="12" fill="#0c0e12"/>
-  <rect x="0.75" y="0.75" width="898.5" height="424.5" rx="11.5" fill="none" stroke="#262c38" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 474" width="900" height="474" role="img" aria-label="BattleShipGame v2 - Live Terminal Arcade Preview">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; white-space: pre; }
+      .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; }
+      .cyan { fill: #5ce1e6; }
+      .blue { fill: #60a5fa; }
+      .green { fill: #4ade80; }
+      .yellow { fill: #facc15; }
+      .red { fill: #f87171; }
+      .magenta { fill: #e879f9; }
+      .white { fill: #f3f4f6; }
+      .gray { fill: #6b7280; }
+      .dim { fill: #4b5563; }
+      .bold { font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="900" height="474" rx="12" fill="#0c0e12"/>
+  <rect x="0.75" y="0.75" width="898.5" height="472.5" rx="11.5" fill="none" stroke="#262c38" stroke-width="1.5"/>
   <path d="M 1 12 Q 1 1 12 1 L 888 1 Q 899 1 899 12 L 899 38 L 1 38 Z" fill="#13161c"/>
   <circle cx="24" cy="20" r="5" fill="#e09f4e"/>
   <circle cx="42" cy="20" r="5" fill="#8ecae6" opacity="0.8"/>
   <circle cx="60" cy="20" r="5" fill="#3a4252"/>
-  <text x="80" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#9ca3af">BattleShipGame v2 - Live Tactical Radar Session</text>
+  <text x="80" y="24" class="hdr" fill="#9ca3af">BattleShipGame v2 - Live Terminal Arcade Edition</text>
   <line x1="1" y1="38" x2="899" y2="38" stroke="#1e2430" stroke-width="1"/>
-  <text x="26" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">$ javac -d out src/main/java/com/radix0x0/battleship/*.java &amp;&amp; java -cp out com.radix0x0.battleship.Main</text>
-  <text x="26" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e09f4e" xml:space="preserve">==================================================================</text>
-  <text x="26" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve">       BATTLESHIP v2 :: USS ENTERPRISE vs. VULCAN FLEET</text>
-  <text x="26" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#9ca3af" xml:space="preserve">          Inspired by Star Trek (2009) - Saturn Nebula</text>
-  <text x="26" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#e09f4e" xml:space="preserve">==================================================================</text>
-  <text x="26" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve">=== MISSION START: Cadet (6x6 Saturn Nebula Sector) ===</text>
-  <text x="26" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">    0  1  2  3  4  5</text>
-  <text x="26" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#9ca3af" xml:space="preserve">   +------------------</text>
-  <text x="26" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 0 | ~  O  ~  ~  ~  ~</text>
-  <text x="26" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 1 | O  ~  ~  ~  X  ~   &lt;- DIRECT HIT! Vulcan Scout damaged</text>
-  <text x="26" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 2 | ~  ~  ~  ~  X  ~   &lt;- SUNK! Vulcan Scout destroyed</text>
-  <text x="26" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 3 | ~  ~  ~  ~  ~  ~</text>
-  <text x="26" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 4 | ~  ~  O  ~  ~  ~</text>
-  <text x="26" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#efede6" xml:space="preserve"> 5 | ~  ~  ~  ~  ~  ~</text>
-  <text x="26" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#86efac" xml:space="preserve">Torpedoes: 13 | Vulcan Ships Remaining: 2 | Accuracy: 40.0%</text>
-  <text x="26" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8ecae6" xml:space="preserve">$ java -ea -cp out com.radix0x0.battleship.GameEngineTest</text>
-  <text x="26" y="384" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#86efac" xml:space="preserve">All 8 BattleShipGame v2 tests passed!</text>
+
+  <text x="26" y="64" class="mono cyan">$ java -jar battleship.jar</text>
+  <text x="26" y="88" class="mono"><tspan class="cyan bold">  ★ BATTLESHIP v2 ARCADE  </tspan><tspan class="gray">—  </tspan><tspan class="yellow">USS Enterprise vs. Vulcan Fleet</tspan></text>
+
+  <text x="26" y="110" class="mono"><tspan class="blue">┌──────────────────────────────────────┐</tspan>  <tspan class="white bold">TACTICAL HUD</tspan></text>
+
+  <text x="26" y="128" class="mono"><tspan class="blue">│</tspan>   <tspan class="dim">.</tspan>         <tspan class="dim">·</tspan>                <tspan class="cyan">.</tspan>       <tspan class="blue">│</tspan>  <tspan class="gray">──────────────────────────</tspan></text>
+  <text x="26" y="146" class="mono"><tspan class="blue">│</tspan>        <tspan class="magenta bold">◁═◆▷</tspan>               <tspan class="dim">.</tspan>          <tspan class="blue">│</tspan>  <tspan class="white">SCORE  </tspan><tspan class="yellow bold">1250</tspan></text>
+  <text x="26" y="164" class="mono"><tspan class="blue">│</tspan>  <tspan class="dim">·</tspan>        <tspan class="red bold">¤</tspan>           <tspan class="green bold">✶</tspan>              <tspan class="blue">│</tspan>  <tspan class="white">BEST   </tspan><tspan class="gray">2100</tspan></text>
+  <text x="26" y="182" class="mono"><tspan class="blue">│</tspan>                  <tspan class="yellow bold">◁╬</tspan><tspan class="red bold">╳</tspan><tspan class="yellow bold">▷</tspan>    <tspan class="dim">·</tspan>           <tspan class="blue">│</tspan>  <tspan class="white">SECTOR </tspan><tspan class="cyan bold">2</tspan><tspan class="gray">  [Commander]</tspan></text>
+  <text x="26" y="200" class="mono"><tspan class="blue">│</tspan>     <tspan class="gray">▓</tspan>            <tspan class="yellow bold">●</tspan>                   <tspan class="blue">│</tspan>  <tspan class="white">COMBO  </tspan><tspan class="magenta bold">x3</tspan></text>
+  <text x="26" y="218" class="mono"><tspan class="blue">│</tspan>        <tspan class="white">▒</tspan>                  <tspan class="green bold">═▷</tspan>         <tspan class="blue">│</tspan>  <tspan class="gray">──────────────────────────</tspan></text>
+  <text x="26" y="236" class="mono"><tspan class="blue">│</tspan>  <tspan class="cyan">.</tspan>                 <tspan class="gray">▓</tspan>         <tspan class="red bold">¤</tspan>       <tspan class="blue">│</tspan>  <tspan class="white">HULL   </tspan><tspan class="green">████████</tspan><tspan class="dim">░░</tspan><tspan class="white"> 80%</tspan></text>
+  <text x="26" y="254" class="mono"><tspan class="blue">│</tspan>           <tspan class="white bold">✹</tspan><tspan class="yellow bold">✦</tspan>     <tspan class="yellow bold">●</tspan>                   <tspan class="blue">│</tspan>  <tspan class="white">SPREAD </tspan><tspan class="yellow">██████████</tspan><tspan class="yellow"> [F]</tspan></text>
+  <text x="26" y="272" class="mono"><tspan class="blue">│</tspan>           <tspan class="red">✳</tspan><tspan class="dim">·</tspan>            <tspan class="cyan bold">◎</tspan>       <tspan class="dim">.</tspan>    <tspan class="blue">│</tspan>  <tspan class="white">SHIELD </tspan><tspan class="cyan">READY [E]</tspan></text>
+  <text x="26" y="290" class="mono"><tspan class="blue">│</tspan>      <tspan class="green bold">+</tspan>           <tspan class="yellow bold">●</tspan>                   <tspan class="blue">│</tspan>  <tspan class="white">AUDIO  </tspan><tspan class="green">SFX+BGM</tspan><tspan class="gray"> [M]</tspan></text>
+  <text x="26" y="308" class="mono"><tspan class="blue">│</tspan>   <tspan class="dim">·</tspan>                    <tspan class="gray">▓</tspan>             <tspan class="blue">│</tspan>  <tspan class="gray">──────────────────────────</tspan></text>
+  <text x="26" y="326" class="mono"><tspan class="blue">│</tspan>             <tspan class="gray">▓</tspan>                 <tspan class="dim">·</tspan>      <tspan class="blue">│</tspan>  <tspan class="white">FLEET  </tspan><tspan class="red bold">3 left</tspan><tspan class="gray"> (sunk 4)</tspan></text>
+  <text x="26" y="344" class="mono"><tspan class="blue">│</tspan>                       <tspan class="red bold">¤</tspan>              <tspan class="blue">│</tspan>  <tspan class="white">AIM    </tspan><tspan class="cyan">68%</tspan><tspan class="gray"> (19/28)</tspan></text>
+  <text x="26" y="362" class="mono"><tspan class="blue">│</tspan>                  <tspan class="cyan bold">▲</tspan>                   <tspan class="blue">│</tspan>  <tspan class="gray">──────────────────────────</tspan></text>
+  <text x="26" y="380" class="mono"><tspan class="blue">│</tspan>     <tspan class="dim">.</tspan>            <tspan class="cyan">∘</tspan>          <tspan class="dim">.</tspan>        <tspan class="blue">│</tspan>  <tspan class="white bold">CONTROLS</tspan></text>
+  <text x="26" y="398" class="mono"><tspan class="blue">│</tspan>            <tspan class="cyan">.</tspan>              <tspan class="white">▒</tspan>          <tspan class="blue">│</tspan>  <tspan class="gray">Arrows/WASD : Fly  M:Audio</tspan></text>
+  <text x="26" y="416" class="mono"><tspan class="blue">│</tspan>  <tspan class="dim">·</tspan>                         <tspan class="dim">·</tspan>         <tspan class="blue">│</tspan>  <tspan class="gray">SPACE : Fire  F : Spread</tspan></text>
+  <text x="26" y="434" class="mono"><tspan class="blue">│</tspan>                  <tspan class="dim">.</tspan>                   <tspan class="blue">│</tspan>  <tspan class="gray">E : Shield  P:Pause Q:Quit</tspan></text>
+
+  <text x="26" y="452" class="mono"><tspan class="blue">└──────────────────────────────────────┘</tspan></text>
+  <text x="26" y="467" class="mono"><tspan class="cyan bold"> VULCAN SCOUT DESTROYED! +450 (x3)</tspan><tspan class="gray">   •   Run with --classic for turn-based radar</tspan></text>
 </svg>
