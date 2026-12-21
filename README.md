@@ -8,7 +8,7 @@
 
 # BattleShipGame v2 - USS Enterprise vs. Vulcan Fleet
 
-[![Java CI](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml/badge.svg)](https://github.com/radix007/BattleShipGame/actions/workflows/ci.yml)
+[![Java CI](https://github.com/radix0x0/BattleShipGame/actions/workflows/ci.yml/badge.svg)](https://github.com/radix0x0/BattleShipGame/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
 
@@ -34,9 +34,7 @@ You can watch the iconic scene that inspired this game [here](https://www.youtub
 
 ## Gameplay
 
-![BattleShipGame Demo](Image/Demo.png)
-
-BattleShipGame v2 upgrades the original single-file prototype into a modular, zero-dependency Java 17 CLI game with:
+BattleShipGame v2 is a modular, zero-dependency Java CLI game with:
 - **ASCII Tactical Radar**: Live fog-of-war grid (`~` Fog, `O` Miss, `X` Hit, `V` Revealed Ship on mission end)
 - **Non-overlapping Vulcan Fleet**: `Vulcan Scout` (2), `Vulcan Cruiser` (3), and `Vulcan Warbird` (4)
 - **Difficulty Modes**:
@@ -60,6 +58,7 @@ javac -d out src/main/java/com/radix0x0/battleship/*.java
 ### Run the Game
 ```bash
 java -cp out com.radix0x0.battleship.Main
+java -cp out com.radix0x0.battleship.Main --version
 ```
 
 ### Compile & Run Unit Tests
